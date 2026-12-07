@@ -1,6 +1,8 @@
 <!-- mcp-name: io.github.tanbopiao/self-healing-pipeline -->
 # self-healing-pipeline 自愈式数据管道算子包
 
+[中文](README.md) | English
+
 自愈式数据管道治理算子包：把《自愈式数据管道 · 大规模公开数据采集的治理方法》白皮书的算子可迁移部分收编为纯标准库单文件。
 Self-healing data pipeline governance operators — pure stdlib, single file.
 
