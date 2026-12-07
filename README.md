@@ -93,3 +93,10 @@ python -m unittest discover tests         # 单测 23 例
 ## 许可
 
 Apache-2.0
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
