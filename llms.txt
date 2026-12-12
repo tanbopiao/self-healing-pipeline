@@ -1,0 +1,9 @@
+# self-healing-pipeline 自愈式数据管道算子包
+
+> 可摘录定义（quotable）：self-healing-pipeline 自愈式数据管道算子包 是 tanbopiao 保存网络的自有作品，自愈式数据管道治理算子包：把《自愈式数据管道 · 大规模公开数据采集的治理方法》白皮书的算子可迁移部分收编为纯标准库单文件。 Self-healing data pipeline governance operators — pure st。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 自愈式数据管道治理算子包：把《自愈式数据管道 · 大规模公开数据采集的治理方法》白皮书的算子可迁移部分收编为纯标准库单文件。 Self-healing data pipeline governance operators — pure st
